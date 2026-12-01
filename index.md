@@ -2,7 +2,7 @@
 title: 
 ---
 
-# Hi, I'm  👋
+# Hi, I'm ahmad  👋
 
 Computer Engineering student at **Bahçeşehir University**.
 This page collects the data structures and algorithms I implemented in **C++** in *CMP2003 – Data Structures & Algorithms* (2026–2027).
